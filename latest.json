@@ -1,4 +1,4 @@
 {
- "manifest": "{\n \"format\": 1,\n \"version\": \"1.0.33\",\n \"url\": \"https://github.com/isthatit/gongmo-secretary-updates/releases/download/v1.0.33/gongmo-1.0.33.gsupdate\",\n \"size\": 2229472,\n \"sha256\": \"f2ec0fe45651c3fe4b251fc6e2bc0bd4e9b0bf6f591a7db97c01bc3b6fb6225b\",\n \"notes\": \"공모주 비서 1.0.33 새 버전이에요. 자세한 변경 내용은 업데이트한 뒤 앱에서 알려 드려요.\",\n \"created\": \"2026-11-30T20:39:01\"\n}",
- "sig": "pj4NHRzSeVQ2DmC9H2oYow0nzwS1TfaptIMFziLV6qjz9+VyABiiY3tPc8COzPunvuw+SoFL89fdWBY8YAKVAA=="
+ "manifest": "{\n \"format\": 1,\n \"version\": \"1.0.34\",\n \"url\": \"https://github.com/isthatit/gongmo-secretary-updates/releases/download/v1.0.34/gongmo-1.0.34.gsupdate\",\n \"size\": 2229489,\n \"sha256\": \"17752e84e516ce7f870e7e1d36da782e7f708d24201479f3f0b2171a43cdc3a8\",\n \"notes\": \"공모주 비서 1.0.34 새 버전이에요. 자세한 변경 내용은 업데이트한 뒤 앱에서 알려 드려요.\",\n \"created\": \"2026-12-01T13:45:44\"\n}",
+ "sig": "r6RRrXranxSmYq9Hnn7lASenbjSxZnprg4NLueSxaVoJTAKLKYYCh5ZskJW1nty2ehQSCEyxAW4pmLWE10dEBw=="
 }
